@@ -8,6 +8,7 @@ import Projects from "./pages/Projects";
 import ProjectDetail from "./pages/ProjectDetail";
 import AchievementsPage from "./pages/AchievementsPage";
 import NotFound from "./pages/NotFound";
+import UmamiAnalytics from "./components/UmamiAnalytics";
 
 const queryClient = new QueryClient();
 
@@ -17,6 +18,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <UmamiAnalytics />
         <Routes>
           <Route path="/" element={<IndexNew />} />
           <Route path="/projects" element={<Projects />} />
